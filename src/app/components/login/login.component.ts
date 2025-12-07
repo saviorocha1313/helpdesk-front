@@ -15,7 +15,7 @@ export class LoginComponent implements OnInit {
 
   creds: Credenciais = {
     email: '',
-    senha: ''
+    password: '' // <-- Mudança importante
   }
 
   email = new FormControl(null, Validators.email);
